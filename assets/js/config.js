@@ -7,11 +7,12 @@ window.LV_CONFIG = {
 
   // 社媒主页链接。留空的不会显示。
   social: {
+    // 2026-12-12：只放已经核实过的账号（Buffer 里连着的两个）。其余改名后再补。
+    Instagram: 'https://www.instagram.com/louisverdehq/',
     TikTok: 'https://www.tiktok.com/@louisverde.jade',
-    Instagram: 'https://www.instagram.com/louisverde.jade/',
-    YouTube: 'https://www.youtube.com/@louisverdejade',
-    Facebook: 'https://www.facebook.com/profile.php?id=61596045304036',
-    X: 'https://x.com/LouisVerdejade'
+    YouTube: '',
+    Facebook: '',
+    X: ''
   },
 
   email: '' // 对外联系邮箱，例如 hello@louisverde.com
