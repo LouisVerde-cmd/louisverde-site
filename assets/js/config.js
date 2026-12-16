@@ -15,5 +15,5 @@ window.LV_CONFIG = {
     X: ''
   },
 
-  email: '' // 对外联系邮箱，例如 hello@louisverde.com
+  email: '' // 对外联系邮箱（用品牌域名的邮箱；空着就不显示）
 };

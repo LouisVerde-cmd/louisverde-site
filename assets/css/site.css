@@ -224,7 +224,7 @@ figcaption { margin-top: 10px; }
 .tabs { grid-column: 8 / span 5; justify-self: end; display: inline-flex; gap: 4px; padding: 4px; border-radius: var(--r-pill); box-shadow: inset 0 0 0 1px var(--c-line); }
 .tabs button { min-height: 40px; padding: 0 18px; border-radius: var(--r-pill); font-size: var(--t-s); color: var(--c-muted); transition: background var(--d-fast), color var(--d-fast); }
 .tabs button[aria-selected="true"] { background: var(--c-forest); color: var(--c-ivory); }
-.tones__stage { position: relative; max-width: 1040px; margin: 0 auto; }   /* 微信原图长边 2276 像素：限制显示宽度，保证 2 倍屏也清楚 */
+.tones__stage { position: relative; max-width: 1040px; margin: 0 auto; }   /* 原图长边 2276 像素：限制显示宽度，保证 2 倍屏也清楚 */
 .tones__panel { position: relative; }
 .tones__panel[hidden] { display: none; }
 .tones__panel .frame { aspect-ratio: auto; }
@@ -314,6 +314,7 @@ figcaption { margin-top: 10px; }
 .gallery--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .gallery--3 figure:first-child:nth-last-child(odd) { grid-column: auto; }
 .piece__more { margin-top: var(--sec-tight); }
+.piece__more .pano__head { position: static; max-width: none; padding: 0; margin: 0 0 var(--s-5); }   /* 12-15 修：单品页底部“也在投票”“首批的另外三款”的标题沿用了首页全景的绝对定位，跑到页面顶上压住面包屑 */
 
 /* ---------- 长文（品牌、指南、服务） ---------- */
 .prose { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); }
